@@ -1,5 +1,12 @@
 # grip-pyrolyze-examples
 
+> [!WARNING]
+> **Archived.** This repository is superseded by
+> [grip-py-demo](https://github.com/owebeeone/grip-py-demo), which contains
+> the maintained GRIP demos for PySide6 and for PyRolyze (`grip_py_demo` and
+> `grip_pyrolyze_demo`). This package is not published and will not be
+> updated.
+
 Example scripts, notebooks, and small apps demonstrating `grip-pyrolyze` and PyRolyze.
 
 - **PyPI project name:** `grip-pyrolyze-examples`
