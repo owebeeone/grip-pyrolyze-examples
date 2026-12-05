@@ -42,7 +42,7 @@ wheels = [
 ]
 
 [[package]]
-name = "grip-py"
+name = "grip-core-py"
 version = "0.1.0"
 source = { editable = "../grip-py" }
 
@@ -55,14 +55,14 @@ name = "grip-pyrolyze-examples"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "grip-py" },
+    { name = "grip-core-py" },
     { name = "httpx" },
     { name = "pyside6" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "grip-py", editable = "../grip-py" },
+    { name = "grip-core-py", editable = "../grip-py" },
     { name = "httpx", specifier = ">=0.27" },
     { name = "pyside6", specifier = ">=6.6" },
 ]
